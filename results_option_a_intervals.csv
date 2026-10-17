@@ -1,0 +1,2 @@
+target,nominal_coverage_pct,empirical_coverage_pct,mean_interval_width,median_interval_width
+bio-liquid (GroupKFold),90.0,69.6,17.455,17.409

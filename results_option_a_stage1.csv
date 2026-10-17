@@ -1,0 +1,4 @@
+target,R2,RMSE,MAE,MAPE_pct
+bio-liquid (random KFold),0.7187,5.236,3.461,9.37
+bio-liquid (GroupKFold),0.1755,8.964,6.177,16.74
+organic oil (GroupKFold),0.651,5.74,3.526,22.98

@@ -1,0 +1,527 @@
+{
+  "access": {
+    "embargo": {
+      "active": false,
+      "reason": null
+    },
+    "files": "public",
+    "record": "public",
+    "status": "open"
+  },
+  "created": "2026-06-15T13:46:31.252500+00:00",
+  "custom_fields": {},
+  "deletion_status": {
+    "is_deleted": false,
+    "status": "P"
+  },
+  "files": {
+    "count": 5,
+    "enabled": true,
+    "entries": {
+      "BioML.py": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:08513736d26a537813d8dee9ff2e978d",
+        "ext": "py",
+        "id": "77e7f100-f7fd-4ec1-a2f5-09084d06bffd",
+        "key": "BioML.py",
+        "links": {
+          "content": "https://zenodo.org/api/records/19205977/files/BioML.py/content",
+          "self": "https://zenodo.org/api/records/19205977/files/BioML.py"
+        },
+        "metadata": {},
+        "mimetype": "text/x-python",
+        "size": 29698,
+        "storage_class": "L"
+      },
+      "README_pyrolysis.txt": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:8275d5a0f02536edba339d8f8e1eb607",
+        "ext": "txt",
+        "id": "ef96e880-761f-4379-9564-99853f09accf",
+        "key": "README_pyrolysis.txt",
+        "links": {
+          "content": "https://zenodo.org/api/records/19205977/files/README_pyrolysis.txt/content",
+          "self": "https://zenodo.org/api/records/19205977/files/README_pyrolysis.txt"
+        },
+        "metadata": {},
+        "mimetype": "text/plain",
+        "size": 9444,
+        "storage_class": "L"
+      },
+      "SA_BioML_Pyrolysis.py": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:62ba0e6ddabad65bcd7aaebef8d7324d",
+        "ext": "py",
+        "id": "996c55b5-8a95-4c6e-8c66-7b250ed3df25",
+        "key": "SA_BioML_Pyrolysis.py",
+        "links": {
+          "content": "https://zenodo.org/api/records/19205977/files/SA_BioML_Pyrolysis.py/content",
+          "self": "https://zenodo.org/api/records/19205977/files/SA_BioML_Pyrolysis.py"
+        },
+        "metadata": {},
+        "mimetype": "text/x-python",
+        "size": 27964,
+        "storage_class": "L"
+      },
+      "SA_BioML_Pyrolysis.txt": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:62ba0e6ddabad65bcd7aaebef8d7324d",
+        "ext": "txt",
+        "id": "49af9305-700f-408e-8735-3609e2f75a67",
+        "key": "SA_BioML_Pyrolysis.txt",
+        "links": {
+          "content": "https://zenodo.org/api/records/19205977/files/SA_BioML_Pyrolysis.txt/content",
+          "self": "https://zenodo.org/api/records/19205977/files/SA_BioML_Pyrolysis.txt"
+        },
+        "metadata": {},
+        "mimetype": "text/plain",
+        "size": 27964,
+        "storage_class": "L"
+      },
+      "pyrolysis.xlsx": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:ee0d3871aea901e36921ca862152f3e8",
+        "ext": "xlsx",
+        "id": "a1a6f421-0f31-4e0f-a4f1-da890ce9eec8",
+        "key": "pyrolysis.xlsx",
+        "links": {
+          "content": "https://zenodo.org/api/records/19205977/files/pyrolysis.xlsx/content",
+          "self": "https://zenodo.org/api/records/19205977/files/pyrolysis.xlsx"
+        },
+        "metadata": {},
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 177138,
+        "storage_class": "L"
+      }
+    },
+    "order": [],
+    "total_bytes": 272208
+  },
+  "id": "19205977",
+  "is_draft": false,
+  "is_published": true,
+  "links": {
+    "access": "https://zenodo.org/api/records/19205977/access",
+    "access_grants": "https://zenodo.org/api/records/19205977/access/grants",
+    "access_links": "https://zenodo.org/api/records/19205977/access/links",
+    "access_request": "https://zenodo.org/api/records/19205977/access/request",
+    "access_users": "https://zenodo.org/api/records/19205977/access/users",
+    "communities": "https://zenodo.org/api/records/19205977/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/19205977/communities-suggestions",
+    "doi": "https://doi.org/10.5281/zenodo.19205977",
+    "draft": "https://zenodo.org/api/records/19205977/draft",
+    "file_modification": "https://zenodo.org/api/records/19205977/file-modification",
+    "files": "https://zenodo.org/api/records/19205977/files",
+    "latest": "https://zenodo.org/api/records/19205977/versions/latest",
+    "latest_html": "https://zenodo.org/records/19205977/latest",
+    "media_files": "https://zenodo.org/api/records/19205977/media-files",
+    "parent": "https://zenodo.org/api/records/18201629",
+    "parent_doi": "https://doi.org/10.5281/zenodo.18201629",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18201629",
+    "parent_html": "https://zenodo.org/records/18201629",
+    "preview_html": "https://zenodo.org/records/19205977?preview=1",
+    "quota_increase": "https://zenodo.org/api/records/19205977/quota-increase",
+    "request_deletion": "https://zenodo.org/api/records/19205977/request-deletion",
+    "requests": "https://zenodo.org/api/records/19205977/requests",
+    "reserve_doi": "https://zenodo.org/api/records/19205977/draft/pids/doi",
+    "self": "https://zenodo.org/api/records/19205977",
+    "self_doi": "https://doi.org/10.5281/zenodo.19205977",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19205977",
+    "self_html": "https://zenodo.org/records/19205977",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:19205977/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:19205977/sequence/default",
+    "versions": "https://zenodo.org/api/records/19205977/versions"
+  },
+  "media_files": {
+    "count": 0,
+    "enabled": false,
+    "entries": {},
+    "order": [],
+    "total_bytes": 0
+  },
+  "metadata": {
+    "contributors": [
+      {
+        "affiliations": [
+          {
+            "id": "05x8mcb75",
+            "identifiers": [
+              {
+                "identifier": "05x8mcb75",
+                "scheme": "ror"
+              },
+              {
+                "identifier": "grid.440850.d",
+                "scheme": "grid"
+              },
+              {
+                "identifier": "0000 0000 9643 2828",
+                "scheme": "isni"
+              }
+            ],
+            "name": "VSB - Technical University of Ostrava"
+          },
+          {
+            "id": "04vjwcp92",
+            "identifiers": [
+              {
+                "identifier": "04vjwcp92",
+                "scheme": "ror"
+              },
+              {
+                "identifier": "grid.424917.d",
+                "scheme": "grid"
+              },
+              {
+                "identifier": "0000 0001 1379 0994",
+                "scheme": "isni"
+              }
+            ],
+            "name": "Jan Evangelista Purkyn\u011b University in \u00dast\u00ed nad Labem"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "Juchelkova",
+          "given_name": "Dagmar",
+          "identifiers": [
+            {
+              "identifier": "0000-0001-5054-9630",
+              "scheme": "orcid"
+            }
+          ],
+          "name": "Juchelkova, Dagmar",
+          "type": "personal"
+        },
+        "role": {
+          "id": "hostinginstitution",
+          "title": {
+            "de": "Bereitstellende Institution",
+            "en": "Hosting institution"
+          }
+        }
+      },
+      {
+        "affiliations": [
+          {
+            "id": "05x8mcb75",
+            "identifiers": [
+              {
+                "identifier": "05x8mcb75",
+                "scheme": "ror"
+              },
+              {
+                "identifier": "grid.440850.d",
+                "scheme": "grid"
+              },
+              {
+                "identifier": "0000 0000 9643 2828",
+                "scheme": "isni"
+              }
+            ],
+            "name": "VSB - Technical University of Ostrava"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "\u0160t\u011bpanec",
+          "given_name": "Libor",
+          "identifiers": [
+            {
+              "identifier": "0000-0003-3916-5016",
+              "scheme": "orcid"
+            }
+          ],
+          "name": "\u0160t\u011bpanec, Libor",
+          "type": "personal"
+        },
+        "role": {
+          "id": "editor",
+          "title": {
+            "de": "EditorIn",
+            "en": "Editor"
+          }
+        }
+      }
+    ],
+    "copyright": "V\u0160B -TUO",
+    "creators": [
+      {
+        "affiliations": [
+          {
+            "id": "008pxsf13",
+            "identifiers": [
+              {
+                "identifier": "008pxsf13",
+                "scheme": "ror"
+              },
+              {
+                "identifier": "grid.444730.0",
+                "scheme": "grid"
+              },
+              {
+                "identifier": "0000 0004 6781 1051",
+                "scheme": "isni"
+              }
+            ],
+            "name": "Yangon Technological University"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "zin lin",
+          "given_name": "ohn",
+          "identifiers": [
+            {
+              "identifier": "0000-0002-1927-6694",
+              "scheme": "orcid"
+            }
+          ],
+          "name": "zin lin, ohn",
+          "type": "personal"
+        }
+      },
+      {
+        "affiliations": [
+          {
+            "id": "05x8mcb75",
+            "identifiers": [
+              {
+                "identifier": "05x8mcb75",
+                "scheme": "ror"
+              },
+              {
+                "identifier": "grid.440850.d",
+                "scheme": "grid"
+              },
+              {
+                "identifier": "0000 0000 9643 2828",
+                "scheme": "isni"
+              }
+            ],
+            "name": "VSB - Technical University of Ostrava"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "Hnin Yee",
+          "given_name": "Aye",
+          "identifiers": [
+            {
+              "identifier": "0009-0003-7062-2251",
+              "scheme": "orcid"
+            }
+          ],
+          "name": "Hnin Yee, Aye",
+          "type": "personal"
+        },
+        "role": {
+          "id": "editor",
+          "title": {
+            "de": "EditorIn",
+            "en": "Editor"
+          }
+        }
+      },
+      {
+        "affiliations": [
+          {
+            "name": "VSB - Technical University of Ostrava"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "\u0160t\u011bpanec",
+          "given_name": "Libor",
+          "identifiers": [
+            {
+              "identifier": "0000-0003-3916-5016",
+              "scheme": "orcid"
+            }
+          ],
+          "name": "\u0160t\u011bpanec, Libor",
+          "type": "personal"
+        },
+        "role": {
+          "id": "editor",
+          "title": {
+            "de": "EditorIn",
+            "en": "Editor"
+          }
+        }
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-01-09",
+        "description": "Dataset Uploading",
+        "type": {
+          "id": "created",
+          "title": {
+            "de": "Erstellt",
+            "en": "Created"
+          }
+        }
+      }
+    ],
+    "description": "<p>This dataset supports the article <em>&ldquo;Mechanistic Machine Learning for Biomass Pyrolysis: Integrating Lignocellulosic Structure, Thermal Severity, and Multi-Objective Optimization for Organic Bio-Oil Yield.&rdquo;</em> It contains experimental and derived data related to biomass pyrolysis, including lignocellulosic structural characteristics, thermal severity parameters, and resulting product yields. The data were used to develop and validate mechanistic machine learning models and to perform multi-objective optimization aimed at maximizing organic bio-oil yield. The dataset is provided in Excel format (<code>Data.xlsx</code>) and is intended to facilitate reproducibility, model benchmarking, and further research in biomass conversion and data-driven process optimization.</p>\n<p>This is a derived dataset created from the original dataset published by https://doi.org/10.1016/j.fuel.2025.135000. The data were processed, additional features were added, and reformatted; no new data were collected.</p>",
+    "languages": [
+      {
+        "id": "eng",
+        "title": {
+          "en": "English"
+        }
+      }
+    ],
+    "publication_date": "2026-06-23",
+    "publisher": "Zenodo",
+    "references": [
+      {
+        "reference": "https://doi.org/10.1016/j.fuel.2025.135000"
+      }
+    ],
+    "resource_type": {
+      "id": "dataset",
+      "title": {
+        "de": "Datensatz",
+        "en": "Dataset"
+      }
+    },
+    "rights": [
+      {
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "id": "cc-by-4.0",
+        "props": {
+          "scheme": "spdx",
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        }
+      }
+    ],
+    "title": "Dataset for Mechanistic Machine Learning for Biomass Pyrolysis"
+  },
+  "parent": {
+    "access": {
+      "owned_by": {
+        "user": "1511457"
+      },
+      "settings": {
+        "accept_conditions_text": null,
+        "allow_guest_requests": false,
+        "allow_user_requests": false,
+        "secret_link_expiration": 0
+      }
+    },
+    "communities": {
+      "default": "5d92c76a-5675-4bd1-bbd9-f25543a55575",
+      "entries": [
+        {
+          "access": {
+            "member_policy": "open",
+            "members_visibility": "public",
+            "record_submission_policy": "open",
+            "review_policy": "closed",
+            "visibility": "public"
+          },
+          "children": {
+            "allow": false
+          },
+          "created": "2025-10-07T05:50:49.913095+00:00",
+          "custom_fields": {},
+          "deletion_status": {
+            "is_deleted": false,
+            "status": "P"
+          },
+          "id": "5d92c76a-5675-4bd1-bbd9-f25543a55575",
+          "links": {},
+          "metadata": {
+            "curation_policy": "<h1>Three simple rules before your submission</h1>\n<h2>1.</h2>\n<p>Before you submit a paper to any of those&nbsp;<strong><a href=\"https://doaj.org/\" target=\"_blank\" rel=\"noopener\">open-access journals</a></strong>, create a&nbsp;<strong>DATASET&nbsp;</strong>first. You will generate a&nbsp;<strong>DOI&nbsp;</strong>to \"properly cite data availability in the <strong>ACCEPTED paper</strong>\". Such data will be made available exactly after the editor accepts your submission, following the review process. Please do not forget to create a preprint (it is a necessity according to this research project). Be careful with those Open-Peer-Review journals and whether the preprint is possible in a journal.</p>\n<p>PREPRINT and SUBMISSION afterwards, both contain the following text:</p>\n<div>Acknowledgement to editors:</div>\n<div>\"<strong><em>An earlier version of our work has been published online as a preprint via the Research Square platform with DOI: ...</em></strong><em>PasteYourByZENODO</em>\".</div>\n<div><em>&nbsp;</em></div>\n<div><em>Data availability (PREPRINT + submited DRAFT:</em></div>\n<div><em>\"</em><strong><em>Open data that includes code to reproduce this research, following these FAIR principles, will be available in the final version of the study via the Zenodo repository.</em></strong><em>\"</em></div>\n<h2>2.</h2>\n<p>One<strong> README </strong>file (simple .<strong>txt </strong>format) that introduces your dataset (including a short description of the research paper, data, screens, graphs, tables, etc.) is essential to publish your record when it is appropriate (after the paper is accepted for publication).&nbsp;</p>\n<h2>3.</h2>\n<p>IMPORTANT: immediate open access must be provided to your data as well as the deposited publication via this repository, under the latest available version of the&nbsp;<strong>Creative Commons Attribution International&nbsp;</strong><strong>Public Licence</strong>&nbsp;(<strong>CC BY</strong>) or a licence with equivalent rights; for monographs and other long-text formats, the licence may exclude commercial uses and derivative works (e.g. CC BY-NC while collaborating with companies). However, do NOT use CC BY-NC-<strong>ND</strong>. Beneficiaries (or authors) must retain sufficient intellectual property rights to comply with the open access requirements. Otherwise, the Open Science policy focuses on the Data Management Plan (DMP).</p>",
+            "description": "Projektov\u00fd z\u00e1m\u011br se orientuje na v\u00fdzkum technick\u00fdch prost\u0159edk\u016f a technologi\u00ed pro Spole\u010dnost 5.0 s viz\u00ed digitaliza\u010dn\u00ed transformace za \u00fa\u010delem energetick\u00fdch optimalizac\u00ed.",
+            "funding": [
+              {
+                "award": {
+                  "number": "CZ.02.01.01/00/23_021/0012599",
+                  "title": {
+                    "en": "V\u00fdzkumn\u00e1 platforma pro digitaliza\u010dn\u00ed transformaci a Spole\u010dnost 5.0"
+                  }
+                },
+                "funder": {
+                  "id": "037n8p820"
+                }
+              }
+            ],
+            "organizations": [
+              {
+                "id": "05x8mcb75"
+              }
+            ],
+            "page": "",
+            "title": "V\u00fdzkumn\u00e1 platforma pro digitaliza\u010dn\u00ed transformaci a Spole\u010dnost 5.0",
+            "type": {
+              "id": "project"
+            }
+          },
+          "revision_id": 5,
+          "slug": "research-platform-for-digital-transformation-and-society-5-0",
+          "updated": "2025-10-30T11:00:56.431278+00:00"
+        }
+      ],
+      "ids": [
+        "5d92c76a-5675-4bd1-bbd9-f25543a55575"
+      ]
+    },
+    "id": "18201629",
+    "pids": {
+      "doi": {
+        "client": "datacite",
+        "identifier": "10.5281/zenodo.18201629",
+        "provider": "datacite"
+      }
+    }
+  },
+  "pids": {
+    "doi": {
+      "client": "datacite",
+      "identifier": "10.5281/zenodo.19205977",
+      "provider": "datacite"
+    },
+    "oai": {
+      "identifier": "oai:zenodo.org:19205977",
+      "provider": "oai"
+    }
+  },
+  "revision_id": 12,
+  "stats": {
+    "all_versions": {
+      "data_volume": 27508962.0,
+      "downloads": 386,
+      "unique_downloads": 363,
+      "unique_views": 472,
+      "views": 533
+    },
+    "this_version": {
+      "data_volume": 21143486.0,
+      "downloads": 300,
+      "unique_downloads": 288,
+      "unique_views": 284,
+      "views": 330
+    }
+  },
+  "status": "published",
+  "swh": {},
+  "updated": "2026-06-22T20:21:10.979676+00:00",
+  "versions": {
+    "index": 2,
+    "is_latest": true
+  }
+}
