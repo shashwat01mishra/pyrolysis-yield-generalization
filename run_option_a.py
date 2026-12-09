@@ -14,7 +14,7 @@ import numpy as np, pandas as pd
 from sklearn.model_selection import GroupKFold
 from pipeline import stage1_baseline, stage2_intervals
 
-DATA = sys.argv[1] if len(sys.argv) > 1 else "pyrolysis.xlsx"
+DATA = sys.argv[1] if len(sys.argv) > 1 else "data/pyrolysis.xlsx"
 FEATS = ["Cellulose(wt%)", "Hemicellulose(wt%)", "Lignin(wt%)", "Ash(wt%)",
          "FixedCarbon(wt%)", "Volatiles(wt%)", "C(wt%)", "H(wt%)", "O(wt%)", "N(wt%)",
          "T(°C)", "HeatingRate(°C/min)", "ParticleSize(mm)", "FlowRate-Nitrogen(ml/min)"]
@@ -54,6 +54,6 @@ print(f"distinct compositions={g2.max() + 1}")
 r2, _ = stage1_baseline(X2, oil[:, None], ["organic oil (GroupKFold)"], groups=g2)
 print(r2.to_string(index=False))
 
-pd.concat([r_rand, r_grp, r2]).to_csv("results_option_a_stage1.csv", index=False)
-iv.to_csv("results_option_a_intervals.csv", index=False)
-print("\nWrote results_option_a_stage1.csv, results_option_a_intervals.csv")
+pd.concat([r_rand, r_grp, r2]).to_csv("results/results_option_a_stage1.csv", index=False)
+iv.to_csv("results/results_option_a_intervals.csv", index=False)
+print("\nWrote results/results_option_a_stage1.csv, results/results_option_a_intervals.csv")

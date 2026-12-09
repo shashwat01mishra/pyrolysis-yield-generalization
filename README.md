@@ -16,7 +16,7 @@ case that matters in practice.
 
 My code is `pipeline.py` and `run_option_a.py`.
 
-- **Data.** `pyrolysis.xlsx` has 1057 rows. Dropping 11 exact duplicates leaves 1046. No
+- **Data.** `data/pyrolysis.xlsx` has 1057 rows. Dropping 11 exact duplicates leaves 1046. No
   other filtering or imputation.
 - **Features (14).** Cellulose, hemicellulose, lignin, ash, fixed carbon, volatiles,
   C, H, O, N (wt %), temperature, heating rate, particle size, nitrogen flow rate.
@@ -34,8 +34,8 @@ My code is `pipeline.py` and `run_option_a.py`.
 
 ## Results
 
-These are the numbers committed in `results_option_a_stage1.csv` and
-`results_option_a_intervals.csv`:
+These are the numbers committed in `results/results_option_a_stage1.csv` and
+`results/results_option_a_intervals.csv`:
 
 | Target | CV | R² | RMSE | MAE | MAPE % |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ without that spread.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install pandas numpy scikit-learn xgboost openpyxl
-python run_option_a.py pyrolysis.xlsx      # writes results_option_a_*.csv
+python run_option_a.py data/pyrolysis.xlsx   # writes results/results_option_a_*.csv
 ```
 
 `pipeline.py` also runs on its own (`python pipeline.py <data.csv|xlsx>`). That mode
@@ -91,12 +91,12 @@ auto-detects char, oil and gas yield columns and uses random KFold.
 
 ## Who wrote what
 
-- **Dataset authors:** `pyrolysis.xlsx`, `README_pyrolysis.txt`, `BioML.py`,
-  `SA_BioML_Pyrolysis.py` (and `SA_BioML_Pyrolysis.txt`, an identical copy). These are
+- **Dataset authors:** `data/pyrolysis.xlsx`, `data/README_pyrolysis.txt`, `third_party/BioML.py`,
+  `third_party/SA_BioML_Pyrolysis.py` (and `third_party/SA_BioML_Pyrolysis.txt`, an identical copy). These are
   unmodified files from the Zenodo record below.
 - **My work:** `pipeline.py`, `run_option_a.py`, and the results files
-  `results_option_a_stage1.csv` and `results_option_a_intervals.csv`.
-- `19205977.json` is the Zenodo metadata export for the record.
+  `results/results_option_a_stage1.csv` and `results/results_option_a_intervals.csv`.
+- `data/19205977.json` is the Zenodo metadata export for the record.
 
 ## Data & Citation
 
@@ -104,14 +104,14 @@ auto-detects char, oil and gas yield columns and uses random KFold.
 (2026). *Dataset for Mechanistic Machine Learning for Biomass Pyrolysis* [pyrolysis.xlsx].
 Zenodo. https://doi.org/10.5281/zenodo.19205977
 
-This is the citation recommended in the dataset's own `README_pyrolysis.txt`. The
+This is the citation recommended in the dataset's own `data/README_pyrolysis.txt`. The
 Zenodo record itself lists three creators: Ohn Zin Lin, Hnin Yee Aye and Libor Štěpanec.
 
 **License.** Creative Commons Attribution 4.0 International (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/. This is confirmed on the live Zenodo
 record, which is open access.
 
-**Changes to the data.** None. `pyrolysis.xlsx` and the other four files from the record
+**Changes to the data.** None. `data/pyrolysis.xlsx` and the other four files from the record
 are byte-identical (md5) to the Zenodo versions. At analysis time, `run_option_a.py` drops
 11 exact duplicate rows in memory, and Run 2 derives an organic-oil target (bio-liquid
 minus water). Neither change is written back to the data file.
